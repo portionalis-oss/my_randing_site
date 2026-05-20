@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>호두당 | 호두파이 카페</title>
+    <meta name="description" content="호두파이를 메인으로 한 카페 호두당. 브런치와 베이커리를 함께 즐길 수 있는 대형카페입니다.">
+    <meta name="keywords" content="호두파이, 카페, 브런치 카페, 베이커리 카페, 대형카페">
+    <meta name="author" content="호두당">
+    <meta name="robots" content="index,follow,max-image-preview:large">
+    <link rel="canonical" href="https://www.hodu-cafe.com">
+    <meta name="theme-color" content="#f2ecff">
+    
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="호두당 | 호두파이 카페">
+    <meta property="og:description" content="호두파이를 메인으로 한 카페 호두당. 브런치와 베이커리를 함께 즐길 수 있는 대형카페입니다.">
+    <meta property="og:image" content="hero-slide.jpg">
+    <meta property="og:url" content="https://www.hodu-cafe.com">
+    <meta property="og:site_name" content="호두당">
+    <meta property="og:locale" content="ko_KR">
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="호두당 | 프리미엄 수제 호두파이 맛집">
+    <meta name="twitter:description" content="달지 않고 고소한 프리미엄 수제 호두파이 전문점. 답례품/단체주문 전국 택배 배송.">
+    <meta name="twitter:image" content="assets/images/og-share-hodu.jpg">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Font (Pretendard) -->
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+
+    <!-- Google Analytics (GA4) Placeholder -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-XXXXXXXXXX');
+    </script>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">호두당</h1>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#about">특별함</a></li>
+                    <li><a href="#products">제품소개</a></li>
+                    <li><a href="#drinks">음료메뉴</a></li>
+                    <li><a href="#b2b">단체주문</a></li>
+                    <li><a href="#inquiry">문의하기</a></li>
+                    <li><a href="#contact">오시는길</a></li>
+                </ul>
+            </nav>
+            <div class="auth-buttons">
+                <button id="btn-login" class="btn btn-auth">로그인</button>
+                <div id="user-info" class="user-info" style="display: none;">
+                    <span id="user-email"></span>님
+                    <button id="btn-logout" class="btn btn-auth">로그아웃</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- [SECTION 1] 메인 Hero -->
+        <section class="hero">
+            <div class="hero-bg hero-bg--a" aria-hidden="true"></div>
+            <div class="hero-bg hero-bg--b" aria-hidden="true"></div>
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <p class="hero-subtitle">매일 아침 100% 수제로 구워내는 프리미엄 명품 호두파이</p>
+                <h2 class="hero-title">설탕의 자극적인 단맛은 줄이고,<br>호두의 묵직한 고소함은 2배로 채웠습니다.</h2>
+                <div class="hero-cta">
+                    <a href="#" class="btn btn-primary">매장 픽업/예약하기</a>
+                    <a href="#" class="btn btn-secondary">전국 택배 주문하기</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- [SECTION 2] 소셜 프루프 -->
+        <section class="social-proof">
+            <div class="container">
+                <h2 class="section-title">이미 수많은 분이 인정해 주신 호두당의 맛</h2>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <span class="stat-num">X,XXX+</span>
+                        <span class="stat-label">누적 판매량</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">4.9 / 5.0</span>
+                        <span class="stat-label">고객 만족도 별점</span>
+                    </div>
+                </div>
+                <div class="review-grid">
+                    <div class="review-card">
+                        <p class="review-text">"단것 싫어하시는 부모님 생신 선물로 드렸는데, 인생 호두파이라며 너무 좋아하세요!"</p>
+                        <p class="review-author">이**님</p>
+                    </div>
+                    <div class="review-card">
+                        <p class="review-text">"회사 답례품으로 돌렸는데 어디서 샀냐고 DM 엄청 받았습니다. 포장도 너무 고급스러워요."</p>
+                        <p class="review-author">김**님</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="reviews" class="reviews">
+            <div class="container">
+                <h2 class="section-title">리뷰 작성</h2>
+                <div class="inquiry-box reveal">
+                    <p class="inquiry-desc">별점과 리뷰를 남겨주시면 서비스 개선에 큰 도움이 됩니다.</p>
+
+                    <div id="review-login-required" class="review-login-required" style="display: none;">
+                        로그인 후 리뷰를 작성할 수 있습니다
+                    </div>
+
+                    <form id="review-form" class="inquiry-form" style="display: none;">
+                        <div class="form-group">
+                            <label>별점</label>
+                            <div id="rating-stars" class="rating-stars" role="radiogroup" aria-label="별점 선택">
+                                <button type="button" class="rating-star-btn" data-value="1" aria-label="1점">★</button>
+                                <button type="button" class="rating-star-btn" data-value="2" aria-label="2점">★</button>
+                                <button type="button" class="rating-star-btn" data-value="3" aria-label="3점">★</button>
+                                <button type="button" class="rating-star-btn" data-value="4" aria-label="4점">★</button>
+                                <button type="button" class="rating-star-btn" data-value="5" aria-label="5점">★</button>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="review-content">리뷰 내용</label>
+                            <textarea id="review-content" name="content" rows="5" placeholder="리뷰 내용을 적어주세요" required></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="review-image-url">이미지 URL (선택)</label>
+                            <input type="url" id="review-image-url" name="image_url" placeholder="https://example.com/image.jpg" inputmode="url">
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" id="submit-review">작성</button>
+                    </form>
+
+                    <div class="review-list-container">
+                        <h3 class="sub-title">최근 리뷰</h3>
+                        <div id="review-summary" class="review-summary">평균 별점 -</div>
+                        <div id="review-list" class="review-list">
+                            <p class="loading-msg">리뷰를 불러오는 중입니다...</p>
+                        </div>
+                        <div id="review-pagination" class="review-pagination" aria-label="리뷰 페이지네이션"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- [SECTION 3] 차별화 포인트 -->
+        <section id="about" class="features">
+            <div class="container">
+                <h2 class="section-title">호두당 호두파이가 특별한 3가지 이유</h2>
+                <div class="features-grid">
+                    <div class="feature-item reveal">
+                        <div class="feature-icon">✨</div>
+                        <h3>쓴맛을 없앤 100% 수제 전처리 호두</h3>
+                        <p>호두 특유의 쌉싸름한 맛을 없애기 위해 끓는 물에 데치고 오븐에 한 번 더 구워내는 까다로운 전처리 과정을 고집합니다.</p>
+                    </div>
+                    <div class="feature-item reveal">
+                        <div class="feature-icon">🍯</div>
+                        <h3>천연 메이플 시럽과 꿀로 낸 '고급스러운 단맛'</h3>
+                        <p>비정제 원당과 천연 메이플 시럽으로 단맛을 최적화하여 남녀노소 건강하게 즐기실 수 있습니다.</p>
+                    </div>
+                    <div class="feature-item reveal">
+                        <div class="feature-icon">⏰</div>
+                        <h3>방부제 ZERO, 당일 생산 원칙</h3>
+                        <p>매일 아침 주문 수량만큼만 구워내어 가장 신선하고 바삭한 식감을 그대로 전달합니다.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- [SECTION 4] 제품 라인업 -->
+        <section id="products" class="products">
+            <div class="container">
+                <h2 class="section-title">용도에 맞게 선택하는 프리미엄 라인업</h2>
+                <div class="product-grid">
+                    <div class="product-card" data-modal="modal-l">
+                        <div class="product-img" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Kentucky_Chocolate_walnut_pie.JPG/960px-Kentucky_Chocolate_walnut_pie.JPG');"></div>
+                        <div class="product-info">
+                            <h3>명품 호두파이 (L/M 사이즈)</h3>
+                            <p class="product-tag">명절 선물, 부모님 생신, 홈파티 디저트</p>
+                            <p class="product-desc">꽉 찬 호두 분태와 부드러운 필링이 어우러진 호두당의 시그니처 대표 메뉴</p>
+                        </div>
+                    </div>
+                    <div class="product-card" data-modal="modal-mini">
+                        <div class="product-img" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Kentucky_Chocolate_walnut_pie_slice.JPG/960px-Kentucky_Chocolate_walnut_pie_slice.JPG');"></div>
+                        <div class="product-info">
+                            <h3>답례품용 미니 호두파이 세트</h3>
+                            <p class="product-tag">결혼식, 돌잔치, 승진/조사 답례품</p>
+                            <p class="product-desc">부담 없는 크기에 감사의 마음을 가득 담은 가성비 최고의 선물 세트</p>
+                        </div>
+                    </div>
+                    <div class="product-card" data-modal="modal-gift">
+                        <div class="product-img" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Gift_box.jpg/960px-Gift_box.jpg');"></div>
+                        <div class="product-info">
+                            <h3>프리미엄 보자기 포장 옵션</h3>
+                            <p class="product-tag">상견례, 명절, 중요한 비즈니스 미팅</p>
+                            <p class="product-desc">전통적이면서도 세련된 보자기 포장으로 선물의 격을 한층 더 높여드립니다.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="drinks" class="drinks">
+            <div class="container">
+                <h2 class="section-title">음료 메뉴</h2>
+                <p class="inquiry-desc">호두파이와 가장 잘 어울리는 음료를 준비했어요. * 가격은 매장 상황에 따라 변동될 수 있습니다.</p>
+                <div class="drink-grid">
+                    <div class="drink-card reveal">
+                        <div class="drink-img" style="background-image: url('https://images.unsplash.com/photo-1521302080334-4bebac2763a6?auto=format&fit=crop&w=900&q=80');"></div>
+                        <div class="drink-info">
+                            <h3>아메리카노</h3>
+                            <p class="drink-tag">HOT / ICE</p>
+                            <p class="drink-desc">깔끔한 바디감과 산미 밸런스가 좋은 시그니처 블렌드</p>
+                            <p class="drink-price">4,000원</p>
+                        </div>
+                    </div>
+                    <div class="drink-card reveal">
+                        <div class="drink-img" style="background-image: url('https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=900&q=80');"></div>
+                        <div class="drink-info">
+                            <h3>카페라떼</h3>
+                            <p class="drink-tag">HOT / ICE</p>
+                            <p class="drink-desc">고소한 우유와 에스프레소가 부드럽게 어우러진 라떼</p>
+                            <p class="drink-price">4,800원</p>
+                        </div>
+                    </div>
+                    <div class="drink-card reveal">
+                        <div class="drink-img" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Caffe_Latte_Special.jpg/960px-Caffe_Latte_Special.jpg');"></div>
+                        <div class="drink-info">
+                            <h3>바닐라 라떼</h3>
+                            <p class="drink-tag">HOT / ICE</p>
+                            <p class="drink-desc">은은한 바닐라 향으로 디저트와 궁합이 좋은 인기 메뉴</p>
+                            <p class="drink-price">5,300원</p>
+                        </div>
+                    </div>
+                    <div class="drink-card reveal">
+                        <div class="drink-img" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/8/8f/Glass_of_lemonade.jpg');"></div>
+                        <div class="drink-info">
+                            <h3>레몬 에이드</h3>
+                            <p class="drink-tag">ICE</p>
+                            <p class="drink-desc">상큼한 레몬과 탄산으로 입가심까지 완벽한 에이드</p>
+                            <p class="drink-price">5,500원</p>
+                        </div>
+                    </div>
+                    <div class="drink-card reveal">
+                        <div class="drink-img" style="background-image: url('https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=900&q=80');"></div>
+                        <div class="drink-info">
+                            <h3>자몽 에이드</h3>
+                            <p class="drink-tag">ICE</p>
+                            <p class="drink-desc">쌉싸름한 자몽의 풍미가 호두파이의 고소함을 살려줘요</p>
+                            <p class="drink-price">5,800원</p>
+                        </div>
+                    </div>
+                    <div class="drink-card reveal">
+                        <div class="drink-img" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Black_Tea_in_Cup.JPG/960px-Black_Tea_in_Cup.JPG');"></div>
+                        <div class="drink-info">
+                            <h3>얼그레이 티</h3>
+                            <p class="drink-tag">HOT / ICE</p>
+                            <p class="drink-desc">베르가못 향이 은은한 클래식 티로 깔끔하게 마무리</p>
+                            <p class="drink-price">4,500원</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- [SECTION 5] 대량 주문 및 문의 -->
+        <section id="b2b" class="b2b">
+            <div class="container">
+                <div class="b2b-box reveal">
+                    <h2>결혼식 답례품 / 기업 단체 주문 안내</h2>
+                    <ul class="b2b-list">
+                        <li>일정 수량 이상 주문 시 전용 스티커 무료 제작 및 부착</li>
+                        <li>대량 주문은 최소 3~5일 전 매장으로 문의 필수</li>
+                    </ul>
+                    <a href="#" class="btn btn-kakao">💬 카카오톡으로 단체 주문 문의하기</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- [SECTION 6] 문의하기 (Contact Form) -->
+        <section id="inquiry" class="inquiry">
+            <div class="container">
+                <h2 class="section-title">문의사항</h2>
+                <div class="inquiry-box reveal">
+                    <p class="inquiry-desc">단체 주문, 제휴 문의 등 궁금하신 점을 남겨주시면 빠르게 답변해 드리겠습니다.</p>
+                    <form id="inquiry-form" class="inquiry-form">
+                        <div class="form-group">
+                            <label for="name">성함</label>
+                            <input type="text" id="name" name="name" placeholder="성함을 입력해주세요" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">전화번호</label>
+                            <input type="tel" id="phone" name="phone" placeholder="전화번호를 입력해주세요 (예: 010-1234-5678)" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="content">문의 내용</label>
+                            <textarea id="content" name="content" rows="5" placeholder="문의하실 내용을 상세히 적어주세요" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" id="submit-inquiry">문의하기</button>
+                    </form>
+                </div>
+
+                <!-- [NEW] 문의 내역 리스트 -->
+                <div class="inquiry-list-container reveal">
+                    <h3 class="sub-title">최근 문의 내역</h3>
+                    <div id="inquiry-list" class="inquiry-list">
+                        <p class="loading-msg">문의 내역을 불러오는 중입니다...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2 class="section-title">오시는 길</h2>
+                <div class="contact-grid">
+                    <div class="contact-map-area">
+                        <div class="contact-map">
+                            <iframe
+                                class="naver-map-iframe"
+                                src="https://naver.me/GzdEelNo"
+                                title="네이버 지도 미리보기"
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"
+                            ></iframe>
+                            <a class="naver-map-overlay" href="https://naver.me/GzdEelNo" target="_blank" rel="noopener noreferrer">네이버 지도에서 크게 보기</a>
+                        </div>
+                        <a class="btn btn-secondary map-link" href="https://naver.me/GzdEelNo" target="_blank" rel="noopener noreferrer">네이버 지도에서 보기</a>
+                    </div>
+                    <div class="contact-info">
+                        <h3>호두당 매장 정보</h3>
+                        <p><strong>주소:</strong> 부산 부산진구 가야대로 772</p>
+                        <p><strong>영업시간:</strong> 매일 10:00 ~ 21:00 (디저트 소진 시 조기 마감)</p>
+                        <p><strong>문의:</strong> 010-XXXX-XXXX</p>
+                        <p class="footer-notice">* 실시간 품절 공지는 인스타그램이 가장 빠릅니다!</p>
+                        <p><strong>인스타그램:</strong> @hodu_dang</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 호두당. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Modal Template -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <!-- Auth Modal -->
+    <div id="auth-modal" class="modal">
+        <div class="modal-content auth-modal-content">
+            <span class="modal-close auth-modal-close">&times;</span>
+            <div class="auth-tabs">
+                <button class="auth-tab-btn active" data-tab="login-tab">로그인</button>
+                <button class="auth-tab-btn" data-tab="signup-tab">회원가입</button>
+            </div>
+            
+            <!-- Login Tab -->
+            <div id="login-tab" class="auth-tab-content active">
+                <form id="login-form">
+                    <div class="form-group">
+                        <label for="login-email">이메일</label>
+                        <input type="email" id="login-email" required placeholder="이메일을 입력하세요">
+                    </div>
+                    <div class="form-group">
+                        <label for="login-password">비밀번호</label>
+                        <input type="password" id="login-password" required placeholder="비밀번호를 입력하세요">
+                    </div>
+                    <button type="submit" class="btn btn-primary auth-submit-btn">로그인</button>
+                </form>
+            </div>
+            
+            <!-- Signup Tab -->
+            <div id="signup-tab" class="auth-tab-content">
+                <form id="signup-form">
+                    <div class="form-group">
+                        <label for="signup-email">이메일</label>
+                        <input type="email" id="signup-email" required placeholder="이메일을 입력하세요">
+                    </div>
+                    <div class="form-group">
+                        <label for="signup-password">비밀번호</label>
+                        <input type="password" id="signup-password" required placeholder="비밀번호를 입력하세요">
+                    </div>
+                    <button type="submit" class="btn btn-primary auth-submit-btn">회원가입</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Supabase JS Library -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <script src="js/main.js?v=20260519_1"></script>
+</body>
+</html>
